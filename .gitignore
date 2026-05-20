@@ -1,0 +1,44 @@
+# ESP-IDF build artifacts
+build/
+sdkconfig
+sdkconfig.old
+*.pyc
+*.pyo
+__pycache__/
+
+# Component manager
+managed_components/
+dependencies.lock
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Server uploads
+server/photos/
+
+# Node modules
+node_modules/
+package.json
+package-lock.json
+
+# Unrelated project files
+*.pdf
+*.pptx
+paper_text.txt
+create_ppt.mjs
+extract_pdf*.js
+extract_pdf*.mjs
+node_modules/
+
+# Claude local settings
+.claude/
+
+# ESP-IDF tools
+.espressif/

@@ -1,0 +1,31 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "lcd_display.c"
+        "touch_driver.c"
+        "ui_main.c"
+        "camera_task.c"
+        "sd_card.c"
+        "wifi_manager.c"
+        "cloud_task.c"
+        "led_control.c"
+    INCLUDE_DIRS "."
+    REQUIRES
+        driver
+        esp_driver_spi
+        esp_driver_i2c
+        esp_lcd
+        esp_driver_sdspi
+        fatfs
+        sdmmc
+        esp_wifi
+        esp_netif
+        nvs_flash
+        esp_event
+        esp_timer
+        esp_psram
+        esp_http_client
+        mqtt
+        json
+        lvgl
+)
